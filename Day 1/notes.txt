@@ -1,0 +1,33 @@
+Day 1 – HTML Notes
+	- HTML: HTML is a markup language used to structure content 		on web pages.
+	- <!DOCTYPE html>: Defines the document as an HTML5 		document.
+	- <html>: The root element that contains the entire HTML 		document.
+	- <head>: Contains metadata, title, and links to external 		resources.
+	- <title>: Defines the title displayed on the browser tab.
+	- <body>: Contains all the content displayed on the webpage.
+	- <h1> to <h6>: Used to define headings in different levels 		of importance.
+	- <p>: Defines a paragraph of text.
+	- <br>: Inserts a line break without starting a new 		paragraph.
+	- <hr>: Creates a horizontal line to separate content.
+	- <b>: Displays text in bold style.
+	- <strong>: Indicates important text, usually displayed in 		bold.
+	- <i>: Displays text in italic style.
+	- <em>: Adds emphasis to text, usually displayed in italic.
+	- <u>: Displays underlined text.
+	- <mark>: Highlights specific text.
+	- <sup>: Displays text slightly above the normal line.
+	- <sub>: Displays text slightly below the normal line.
+	- <ul>: Creates an unordered list with bullet points.
+	- <ol>: Creates an ordered list with numbers or letters.
+	- <li>: Defines an individual item inside a list.
+	- <a>: Creates a hyperlink to another webpage or resource.
+	- <img>: Embeds an image into the webpage.
+	- <!-- -->: Used to write comments that are not displayed in 		the browser.
+HTML Attributes
+	Attributes provide additional information about HTML 	elements and are generally written inside the opening tag.
+	- href: Specifies the destination URL of a link.
+	- src: Specifies the path or URL of an image or external 		resource.
+	- alt: Provides alternative text for an image.
+	- width: Specifies the width of an element.
+	- height: Specifies the height of an element.
+	- target: Specifies where the linked page should open.
